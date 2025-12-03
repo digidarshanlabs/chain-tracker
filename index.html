@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#1a1a1a">
+    <meta name="description" content="Don't Break the Chain - A strict habit tracker">
+    <title>Chain Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+
+    <header>
+        <h1>Chain Tracker</h1>
+        <div class="header-controls">
+            <button id="btn-export" title="Export Data">↓</button>
+            <button id="btn-import" title="Import Data">↑</button>
+            <input type="file" id="file-input" style="display: none;" accept=".json">
+        </div>
+    </header>
+
+    <main id="habit-list">
+        <div id="empty-state">No habits yet. Start a chain below.</div>
+    </main>
+
+    <footer class="add-habit-container">
+        <input type="text" id="new-habit-name" placeholder="New habit name...">
+        <button id="btn-add">+</button>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
